@@ -1,0 +1,5 @@
+*.dmp filter=lfs diff=lfs merge=lfs -text
+*.btd filter=lfs diff=lfs merge=lfs -text
+*.bti filter=lfs diff=lfs merge=lfs -text
+*.sqlite3 filter=lfs diff=lfs merge=lfs -text
+viral.1.1.genomic.fna.nsq filter=lfs diff=lfs merge=lfs -text

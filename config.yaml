@@ -1,0 +1,23 @@
+# database location
+# Upadate all database locations
+
+# Point databases to the location of your databases
+databases: /home/epi2mewsl/
+  # usual nt_db: databases/ncbi/blast/nt/core_nt
+
+# These will all have the value of databases joined to them
+# when the pipeline runs
+host_dna: databases/humandna/hg38
+host_rna: databases/humanrna/hg38_mrna
+nt_db:  other_databases/refseq_bact_viral
+diamond_db: diamond/diamondnr
+tax_nodes: databases/ncbi/taxonomy/nodes.dmp
+tax_names: databases/ncbi/taxonomy/names.dmp
+temp_dir:  /opt/VDBSoftware/shared/temp
+nr_db:  databases/ncbi/blast/nr/nr
+
+PHRED_OFFSET: 33
+SEQUENCE_PLATFORM: illumina  #choices are: illumina,454
+NODE_NUM: 10  # Number of computer nodes or CPUS
+#paired end lane to run
+blast_unassembled: 1000
